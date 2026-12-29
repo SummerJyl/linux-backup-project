@@ -13,7 +13,7 @@ bash healthcheck.sh
 ```
 
 ## Requirements
-- `sudo` access for the database dump
+- A database user that can read `emp` (no `sudo` needed)
 - An SSH key set up for the second server
 
 ## Tested
